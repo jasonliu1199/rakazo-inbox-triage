@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "inbox-triage",
+  "version": "0.1.0",
+  "description": "Watch email and chat for what needs you: a one-line notice the moment something important arrives, silence for the rest, and a recap of everything in your morning and evening reports.",
+  "license": "Apache-2.0",
+  "keywords": ["email", "inbox", "triage", "notifications", "routines", "digest"]
+}
